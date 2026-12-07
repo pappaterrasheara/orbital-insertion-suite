@@ -1,0 +1,8 @@
+[project]
+name = "orbital-insertion-suite"
+version = "0.0.1"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

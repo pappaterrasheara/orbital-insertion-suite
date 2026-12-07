@@ -2,7 +2,8 @@
 
 ## Milestone 0 — Project Tidiness
 - [ ] Repo structure + docs scaffolding
-- [ ] Formatting + linting (ruff + black) and basic test runner (pytest)
+- [ ] Formatting + linting (ruff + black)
+- [x] Basic test runner (pytest)
 - [ ] Consistent units strategy (SI everywhere) + unit conventions documented in `docs/assumptions.md`
 - [ ] Add a `runs/` directory convention (timestamped outputs: JSON + plots)
 
@@ -28,7 +29,7 @@
 
 ## Milestone 2.5 — Results Schema Contract (UI-ready)
 - [ ] Define a stable results JSON schema (inputs, time series, summary, constraints, success/fail reasons)
-- [ ] Serializer + version tag (e.g., `"schema_version": "0.1"`)
+- [x] Serializer + version tag (`"schema_version": "0.1"`, in `orbital_insertion_suite/results.py`)
 - [ ] Create one “golden run” dataset for demos and UI development (no backend required)
 
 Rationale: the UI must consume a contract, not simulator internals.
@@ -75,7 +76,8 @@ Frontend (TypeScript)
 Goal: a professional mission-analysis experience without bloating physics scope.
 
 ## Milestone 7 — Packaging + Quality Gates
-- [ ] GitHub Actions CI: lint + tests on every pull request
+- [x] GitHub Actions CI: tests on every push and pull request
+- [ ] Add linting to CI
 - [ ] `pyproject.toml` for dependencies and tooling
 - [ ] Minimal CLI entry point (`python -m orbital_insertion_suite ...`)
 - [ ] Release v0.1 tag + stable “golden demo” command
