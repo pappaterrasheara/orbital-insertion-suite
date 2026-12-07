@@ -73,3 +73,7 @@ docs/roadmap.md                      milestones and who's doing what
 - Luis Camilo Alvarez C.: packaging and tests
 
 New work goes on a branch (like `feature/simulator-core`) and gets merged into `main` through a pull request, so the other person can review it first.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
